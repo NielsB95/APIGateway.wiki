@@ -1,7 +1,10 @@
-This page will describe the projects in this solution. Every project has its own task, which will help make this application loosely coupled.
+This page will describe the projects in the solution. Every project has its own purpose, which will help make this application loosely coupled.
 
 ## APIGateway
 This is the main project of the solution. This part will make sure that all other components are initialized correctly. The most important feature is that it is the bootable part of the application.
 
 ## APIGateway.Authentication
 This part of the application will verify if the request can be passed through or should be rejected. The authentication and authorization won't be done in this application. Instead, the gateway will ask the `Authentication service` how to judge these credentials. To improve the performance and passthrough speed same caching might be applied.
+
+## APIGateway.Services
+In `Services` we keep track of the available services that we can forward requests to. Other services will be able to register themselves by signing up. Other services need to specify on what endpoints they are available. 
