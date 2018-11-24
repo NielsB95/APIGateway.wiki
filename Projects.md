@@ -7,4 +7,4 @@ This is the main project of the solution. This part will make sure that all othe
 This part of the application will verify if the request can be passed through or should be rejected. The authentication and authorization won't be done in this application. Instead, the gateway will ask the `Authentication service` how to judge these credentials. To improve the performance and passthrough speed same caching might be applied.
 
 ## APIGateway.Services
-In `Services` we keep track of the available services that we can forward requests to. Other services will be able to register themselves by signing up. Other services need to specify on what endpoints they are available. 
+In `APIGateway.Services` we keep track of the available services that we can forward requests to. Other services will be able to register themselves by signing up. Other services need to specify on what endpoints they are available. 
