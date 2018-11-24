@@ -8,6 +8,7 @@ Services register themselves by sending a POST-request to the APIGateway. In thi
     "Name": "<Name of the microservice>",
     "DomainName": "http(s)://<Address on which the service is available>",
     "Port": 0,
+    "Version": "0.0.1",
     "Endpoints": [
         {
            "Method": "<HTTP Method Type>",
