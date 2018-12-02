@@ -9,7 +9,7 @@ Services register themselves by sending a POST-request to the APIGateway. In thi
     "DomainName": "http(s)://<Address on which the service is available>",
     "Port": 0,
     "Version": "0.0.1",
-    "Prefix": "<pathname prefix>"
+    "Prefix": "<pathname prefix>",
     "Endpoints": [
         {
            "Method": "<HTTP Method Type>",
