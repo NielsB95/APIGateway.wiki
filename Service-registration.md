@@ -13,8 +13,7 @@ Services register themselves by sending a POST-request to the APIGateway. In thi
     "Endpoints": [
         {
            "Method": "<HTTP Method Type>",
-           "Pathname": "<Pathname of the url>",
-           "ExposedPathname": "<Optional><The pathname that is exposed by the gateway>"
+           "Pathname": "<Pathname of the url>"
         }
     ]
 }
